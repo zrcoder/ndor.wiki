@@ -41,8 +41,8 @@ fill
 
 ## 更多内容
 
-### [API](./Api.md)
+### [API](https://github.com/zrcoder/niudour/wiki/Api)
 
-### [教程](./Tutorials.md)
+### [教程](https://github.com/zrcoder/niudour/wiki/Tutorials)
 
-### [示例](./Examples.md)
+### [示例](https://github.com/zrcoder/niudour/wiki/Examples)
