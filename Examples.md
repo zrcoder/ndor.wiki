@@ -4,21 +4,21 @@
 
 ```c
 context 1024, 512
-lineW 50
+linew 50
 
 colors := [
-	"red",
-	"orange",
-	"yellow",
-	"green",
-	"blue",
-	"violet",
-	"indigo",
+    "red",
+    "orange",
+    "yellow",
+    "green",
+    "blue",
+    "violet",
+    "indigo",
 ]
 
 const x, y = 512, 512
 const from, to = 0, -180
-r := 480
+r := 480.0
 
 for c <- colors {
     color c
@@ -55,7 +55,7 @@ scale 40, 40
 from -10, 0
 bezier -8, -8, 8, 8, 10, 0
 color "orange"
-lineW 8
+linew 8
 fill preserve
 dash 1, 10
 color "lightblue"
@@ -75,7 +75,7 @@ const (
 )
 
 n := all/delta
-degree := 0
+degree := 0.0
 
 context 1024, 1024
 color 0, 0, 0, 0.2
@@ -149,7 +149,7 @@ for i <- :100 {
     a := rand.float64*0.5 + 0.5
     w := rand.float64*4 + 1
     color r, g, b, a
-    lineW w
+    linew w
     from x1, y1
     to x2, y2
     stroke
@@ -181,7 +181,7 @@ func col(x int) {
 }
 
 context width, height
-lineW 1
+linew 1
 
 for x <- minor:width:minor {
     col x
@@ -217,7 +217,7 @@ for i <- 100:901:20 {
     x := float64(i)
     from x+50, 0
     to x-50, 1000
-    lineW w
+    linew w
     stroke
     w += 0.1
 }
@@ -243,10 +243,10 @@ for j <- :10 {
 color "orange"
 fill preserve
 color "green"
-lineW 8
+linew 8
 stroke preserve
 color "red"
-lineW 4
+linew 4
 stroke preserve
 ```
 
@@ -266,7 +266,7 @@ func points(ps []Point) {
     color "white"
     fill preserve
     color "black"
-    lineW 4
+    linew 4
     stroke
 }
 
@@ -279,7 +279,7 @@ func connect(ps []Point) {
         to p.x, p.y
     }
     color "#FF2D00"
-    lineW 8
+    linew 8
     stroke
 }
 
@@ -292,7 +292,7 @@ func bezierPoints(ps []Point) {
         ps = ps[2:]
     }
     color "#3E606F"
-    lineW 16
+    linew 16
     fill preserve
     color "black"
     stroke
@@ -325,7 +325,7 @@ color "black"
 for i <- :n {
     t := float64(i) / n
     d := t*s*0.4 + 10
-    a := pi*2*t*20
+    a := math.Pi*2*t*20
     x := s/2 + math.cos(a)*d
     y := s/2 + math.sin(a)*d
     r := t*8
@@ -341,37 +341,37 @@ fill
 
 ```c
 type point struct {
-	x, y float64
+    x, y float64
 }
 
 func genPoints(n int, x, y, r float64) []point {
-	result := make([]point, n)
-	for i, _ <- result {
-		angle := float64(i)*2*pi/float64(n) - pi/2
-		result[i] = point{
-			x: x + r*math.cos(angle),
-			y: y + r*math.sin(angle),
-		}
-	}
-	return result
+    result := make([]point, n)
+    for i, _ <- result {
+        angle := float64(i)*2*math.Pi/float64(n) - math.Pi/2
+        result[i] = point{
+            x: x + r*math.cos(angle),
+            y: y + r*math.sin(angle),
+        }
+    }
+    return result
 }
 
 context 1024, 1024
 n := 5
 points := genPoints(n, 512, 512, 400)
 for i <- :n + 1 {
-	index := (i * 2) % n
-	p := points[index]
-	if i == 0 {
-		from p.x, p.y
-	} else {
-		to p.x, p.y
-	}
+    index := (i * 2) % n
+    p := points[index]
+    if i == 0 {
+        from p.x, p.y
+    } else {
+        to p.x, p.y
+    }
 }
 color 0, 127, 0
 fill preserve
 color 0, 127, 0, 0.5
-lineW 16
+linew 16
 stroke
 ```
 
