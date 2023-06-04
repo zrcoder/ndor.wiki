@@ -10,7 +10,7 @@
 
 我们将在一个二维坐标系里用`编码`的方式来画图。
 
-`niudour`支持 [Go+](https://goplus.org) 和 [Go](https://go.dev) 两种编程语言。
+`ndor`支持 [Go+](https://goplus.org) 和 [Go](https://go.dev) 两种编程语言。
 
 ## Hello Word
 
@@ -36,13 +36,13 @@ fill
 
 部署到了GitHub 和 Netlify，可以在这里访问：
 
-- <https://zrcoder.github.io/niudour>
-- <https://niudour.netlify.app>
+- <https://zrcoder.github.io/ndor>
+- <https://ndor.netlify.app>
 
 > 这是个 `PWA`应用，浏览器加载完成后，可以点击右上角的下载按钮成为本地应用，后续没网的时候也能玩。
 
 ## 更多内容
 
-### [API](https://github.com/zrcoder/niudour/wiki/Api)
+### [API](https://github.com/zrcoder/ndor/wiki/Api)
 
-### [教程](https://github.com/zrcoder/niudour/wiki/Tutorials)
+### [教程](https://github.com/zrcoder/ndor/wiki/Tutorials)
