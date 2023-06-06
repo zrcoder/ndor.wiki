@@ -34,10 +34,9 @@ fill
 
 ## 体验网站
 
-部署到了GitHub 和 Netlify，可以在这里访问：
+部署到了 Netlify，可以在这里访问：
 
-- <https://zrcoder.github.io/ndor>
-- <https://ndor.netlify.app>
+<https://ndor.netlify.app>
 
 > 这是个 `PWA`应用，浏览器加载完成后，可以点击右上角的下载按钮成为本地应用，后续没网的时候也能玩。
 
