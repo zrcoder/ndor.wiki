@@ -10,7 +10,7 @@
 
 我们将在一个二维坐标系里用`编码`的方式来画图。
 
-`ndor`支持 [Go+](https://goplus.org) 和 [Go](https://go.dev) 两种编程语言。
+`ndor`支持 [XGo](https://xgo.dev) 和 [Go](https://go.dev) 两种编程语言。
 
 ## Hello Word
 
